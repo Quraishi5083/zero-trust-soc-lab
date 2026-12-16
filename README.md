@@ -50,19 +50,37 @@ Every claim above is evidenced by screenshots and transcribed terminal output in
 | Splunk Universal Forwarder | 10.6.1.1 | Log forwarding to Splunk Enterprise (`zt_lab`) |
 | Docker Engine + Compose | pinned images | Container runtime |
 
+## Phases
+
+| Phase | What was built | Evidence |
+|---|---|---|
+| 1 | Infrastructure and network configuration | [phase-1](screenshots/phase-1/README.md) |
+| 2 | Container networking, storage and project foundation | [phase-2](screenshots/phase-2/README.md) |
+| 3 | Identity provider, MFA and OIDC client (Keycloak) | [phase-3](screenshots/phase-3/README.md) |
+| 4 | Protected application (Gitea) | [phase-4](screenshots/phase-4/README.md) |
+| 5 | Policy enforcement point and OIDC integration (Pomerium) | [phase-5](screenshots/phase-5/README.md) |
+| 6 | Group-based access enforcement | [phase-6](screenshots/phase-6/README.md) |
+| 7 | Log integration with Splunk | [phase-7](screenshots/phase-7/README.md) |
+
 ## Repository layout
 
 ```
-zero-trust-lab/
-├── architecture/     diagrams and network design
-├── documentation/    technical report and phase progress records
-├── keycloak/         Keycloak configuration
-├── pomerium/         Pomerium config and policy
-├── gitea/            Gitea configuration
-├── splunk/           searches, detection rules, dashboards
-├── test-cases/       evaluation test matrix
-└── screenshots/      phase-by-phase evidence
+zero-trust-soc-lab/
+├── README.md
+├── .gitignore
+├── architecture/     architecture diagrams after Phases 1, 4, 5, 6 and 7
+├── documentation/    full technical report (Markdown, PDF and DOCX)
+└── screenshots/      phase-by-phase evidence, phase-1 to phase-7
+    ├── phase-1/      infrastructure and network configuration
+    ├── phase-2/      container networking, storage and project foundation
+    ├── phase-3/      identity provider, MFA and OIDC client
+    ├── phase-4/      protected application (Gitea)
+    ├── phase-5/      policy enforcement point and OIDC integration
+    ├── phase-6/      group-based access enforcement
+    └── phase-7/      log integration with Splunk
 ```
+
+All 53 figures from the technical report are included: 48 evidence screenshots across Phases 2-7 (Phase 1 evidence is transcribed in the report) and 5 architecture diagrams. Service configuration files and secrets are not published; the report documents the configuration with secret values kept private.
 
 ## Security notes
 
@@ -72,7 +90,7 @@ zero-trust-lab/
 
 ## Full report
 
-The complete technical report (67 pages, 53 figures) documents each phase: design decisions, configuration, verification steps, evidence, issues and lessons learned, security analysis, evaluation plan, and limitations.
+The complete technical report (67 pages, 53 figures) documents each phase: design decisions, configuration, verification steps, evidence, issues and lessons learned, security analysis, evaluation plan, and limitations. Read it as [Markdown](documentation/REPORT.md), [PDF](documentation/Zero_Trust_SOC_Lab_Technical_Report.pdf) or [DOCX](documentation/Zero_Trust_SOC_Lab_Technical_Report.docx).
 
 ## References
 
