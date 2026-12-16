@@ -1,0 +1,7 @@
+.env
+*.key
+*.pem
+*.p12
+*.crt
+credentials*
+secrets/
