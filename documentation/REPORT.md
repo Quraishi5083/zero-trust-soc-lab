@@ -235,8 +235,8 @@ zero-trust-lab/
 |   |-- dashboards/      monitoring dashboards
 |-- test-cases/          access-control and security test scenarios
 |-- screenshots/
-|   |-- day-01/
-|   |-- day-02/          evidence collected during development
+|   |-- phase-1/
+|   |-- phase-2/          evidence collected during development
 |-- compose.yaml
 |-- .gitignore
 ```
@@ -326,7 +326,7 @@ volumes:
 
 docker compose config parsed the file without a YAML error and printed name: zero-trust-lab and services: {}. Service attachments to the networks and volumes will be added when the services are defined.
 
-Evidence: screenshot 05-day02-final-state.png (docker network ls, docker volume ls, docker compose config, ls -la).
+Evidence: screenshot 05-phase-2-final-state.png (docker network ls, docker volume ls, docker compose config, ls -la).
 
 Terminal output (transcribed from the screenshot; docker network ls is the same as in screenshot 01):
 
@@ -944,7 +944,7 @@ Phase 6 (reported 24 November 2026) turned the proxy from an authenticator into 
 
 ### 2. Policy change
 
-Before editing, the Pomerium configuration was backed up to ~/zero-trust-backups/config.yaml.before-day06. The rule to replace was the temporary allow_any_authenticated_user: true, which let every authenticated user reach Gitea regardless of group.
+Before editing, the Pomerium configuration was backed up to ~/zero-trust-backups/config.yaml.before-phase-6. The rule to replace was the temporary allow_any_authenticated_user: true, which let every authenticated user reach Gitea regardless of group.
 
 ```
 policy:
@@ -1097,7 +1097,7 @@ Because the output travels through /var/log/syslog, the application events share
 
 ### 9. Keycloak authentication events
 
-The jboss-logging listener was enabled for the realm zero-trust-lab and user events are saved for 7 phases (Figures R and S).
+The jboss-logging listener was enabled for the realm zero-trust-lab and user events are saved for 7 days (Figures R and S).
 
 Figure R: jboss-logging event listener enabled for the zero-trust-lab realm
 
@@ -1221,7 +1221,7 @@ Windows endpoint and Sysmon telemetry are not yet part of the verified pipeline.
 
 ## Issues, mitigations and lessons learned
 
-This log grows each day. Newest entries go at the top.
+This log grows with each phase. Newest entries go at the top.
 
 
 ## Security analysis and hardening agenda
