@@ -7,6 +7,8 @@ A reproducible, single-host Zero Trust Architecture (ZTA) laboratory built and e
 
 ## Architecture
 
+![Zero Trust SOC Lab architecture overview](architecture/zero-trust-soc-lab-overview.png)
+
 ```
 Employee browser
       │  HTTPS (locally trusted TLS)
@@ -68,7 +70,7 @@ Every claim above is evidenced by screenshots and transcribed terminal output in
 zero-trust-soc-lab/
 ├── README.md
 ├── .gitignore
-├── architecture/     architecture diagrams after Phases 1, 4, 5, 6 and 7
+├── architecture/     overview diagram plus architecture diagrams after Phases 1, 4, 5, 6 and 7
 ├── documentation/    full technical report (Markdown, PDF and DOCX)
 └── screenshots/      phase-by-phase evidence, phase-1 to phase-7
     ├── phase-1/      infrastructure and network configuration
